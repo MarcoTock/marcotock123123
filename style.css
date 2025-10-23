@@ -161,3 +161,111 @@ input[type="password"] {
     outline: none;
 
 }
+
+
+
+/* ======================= RESPONSIVIDADE ======================= */
+
+/* Telas grandes (acima de 1200px) */
+@media (min-width: 1200px) {
+    .page {
+      max-width: 1200px;
+      grid-template-columns: 1fr 400px;
+    }
+    .hero h1 {
+      font-size: 2.8rem;
+    }
+  }
+  
+  /* Telas médias (tablets e laptops menores) */
+  @media (max-width: 992px) {
+    .page {
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+  
+    .hero {
+      order: 2;
+      text-align: center;
+      padding: 2rem;
+    }
+  
+    .hero h1 {
+      font-size: 2.2rem;
+    }
+  
+    .login {
+      order: 1;
+      align-items: center;
+    }
+  
+    .card {
+      max-width: 400px;
+      width: 100%;
+    }
+  }
+  
+  /* Telas pequenas (celulares grandes, até 768px) */
+  @media (max-width: 768px) {
+    body {
+      padding: 1.2rem;
+    }
+  
+    .page {
+      gap: 1.5rem;
+    }
+  
+    .hero {
+      padding: 1.5rem;
+    }
+  
+    .hero h1 {
+      font-size: 1.8rem;
+    }
+  
+    .hero p {
+      font-size: 0.95rem;
+    }
+  
+    .card {
+      padding: 1.5rem;
+    }
+  
+    .btn.primary {
+      font-size: 0.95rem;
+    }
+  }
+  
+  /* Telas muito pequenas (celulares compactos, até 480px) */
+  @media (max-width: 480px) {
+    .page {
+      grid-template-columns: 1fr;
+    }
+  
+    .hero {
+      display: none; /* esconde o painel lateral para focar no login */
+    }
+  
+    .card {
+      width: 100%;
+      padding: 1.2rem;
+      box-shadow: none;
+      background: rgba(255,255,255,0.05);
+    }
+  
+    input[type="email"],
+    input[type="password"] {
+      font-size: 0.9rem;
+      padding: 10px;
+    }
+  
+    .btn.primary {
+      padding: 10px;
+      font-size: 0.9rem;
+    }
+  
+    .signup {
+      font-size: 0.85rem;
+    }
+  }
+  
